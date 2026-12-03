@@ -1,5 +1,8 @@
 issuer: https://token.actions.githubusercontent.com
-subject_pattern: "repo:liatrio/.*:ref:refs/heads/main"
+# only the autogov repos this token covers may mint it. octo-sts is an
+# always-bypass actor on their main rulesets, so contents:write here can push
+# to main past review. optional @<id> segments tolerate immutable OIDC subjects.
+subject_pattern: "repo:liatrio(@[0-9]+)?/(autogov|autogov-workflows|autogov-policy-library|autogov-caller-workflows)(@[0-9]+)?:ref:refs/heads/main"
 
 permissions:
   actions: read
