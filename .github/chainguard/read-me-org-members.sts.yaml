@@ -1,9 +1,8 @@
 issuer: https://token.actions.githubusercontent.com
 # Allow liatrio/read-me's weekly prune-deactivated workflow (running on main,
-# which covers scheduled runs; TEMPORARILY also the PR branch feat/prune-deactivated-workflow
-# so liatrio/read-me#516 can be tested before merge. Revert to main-only afterwards) to check whether a GitHub user is still a member
+# which covers scheduled runs) to check whether a GitHub user is still a member
 # of the liatrio org. Org-level permission, so no `repositories:` list.
-subject_pattern: "repo:liatrio(@[0-9]+)?/read-me(@[0-9]+)?:ref:refs/heads/(main|feat/prune-deactivated-workflow)"
+subject_pattern: "repo:liatrio(@[0-9]+)?/read-me(@[0-9]+)?:ref:refs/heads/main"
 
 permissions:
   members: read
