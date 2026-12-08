@@ -1,0 +1,8 @@
+issuer: https://token.actions.githubusercontent.com
+# Allow liatrio/read-me's weekly prune-deactivated workflow (running on main,
+# which covers scheduled runs) to check whether a GitHub user is still a member
+# of the liatrio org. Org-level permission, so no `repositories:` list.
+subject_pattern: "repo:liatrio(@[0-9]+)?/read-me(@[0-9]+)?:ref:refs/heads/main"
+
+permissions:
+  members: read
