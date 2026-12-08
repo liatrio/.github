@@ -1,0 +1,7 @@
+issuer: https://token.actions.githubusercontent.com
+# TEMPORARY: lets the feat/prune-deactivated-workflow branch of liatrio/read-me
+# verify the members:read exchange before its PR is merged. Delete after testing.
+subject_pattern: "repo:liatrio(@[0-9]+)?/read-me(@[0-9]+)?:ref:refs/heads/feat/prune-deactivated-workflow"
+
+permissions:
+  members: read
